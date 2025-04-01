@@ -6,14 +6,13 @@ Electrum is a commonly used material in many ore and alloy based mods, usually c
 ## Appearance
 Two different types of Electrum Ore exists, being Electrum Ore and Deepslate Electrum Ore as seen following:
 
-[electrum]
-
+![electrum](https://github.com/user-attachments/assets/ea1c2da2-97d0-42c6-b2f3-876c6e714b56)
 ## World Generation
+Electrum tends to spawn a little under right around where stone begins turning to deepslate in large amounts.  Roughly 10 to 14 ores in one vein, if not more.
 
 Utilizing the mod Roughly Enough Resources, I'm able to procure the following graph.
 
-[Graph not found]
-
+![electrum_overworld](https://github.com/user-attachments/assets/d78ddf72-3682-4de7-b444-e567f9b817af)
 
 ## Loot Tables and Recipes
 Electrum ores will drop Raw Electrum and is affected by the Fortune Enchantment.
